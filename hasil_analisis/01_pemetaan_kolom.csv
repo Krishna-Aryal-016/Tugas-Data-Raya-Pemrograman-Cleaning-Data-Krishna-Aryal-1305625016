@@ -1,0 +1,9 @@
+kolom,peran,dipakai_untuk
+tahun_data,Waktu,tren dan pertumbuhan per tahun
+total_kematian,Angka,dijumlah dan dirata-rata (ukuran utama)
+jumlah_laporan,Angka,"hanya untuk cek duplikat, tidak dianalisis"
+kategori,Kategori,pengelompokan (3 kategori)
+penyebab,Identitas,menghitung jumlah penyebab unik dan peringkat
+sumber,Keterangan,"asal data, tidak dianalisis"
+halaman,Keterangan,"asal data, tidak dianalisis"
+url_sumber,Keterangan,"asal data, tidak dianalisis"
