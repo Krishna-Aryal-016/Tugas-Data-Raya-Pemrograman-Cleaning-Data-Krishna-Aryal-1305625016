@@ -1,6 +1,6 @@
 # Dashboard Penyebab Kematian di Indonesia (Streamlit)
 
-Project mata kuliah **Data Raya dan Pemrograman** memberikan penugasan untuk menampilkan dataset untuk dataset saya, yakni [data penyebab kematian di Indonesia yang dilaporkan (2000–2022)], data tersebut sudah dibersihkan dan dianalisis ke dalam dashboard interaktif menggunakan Streamlit. Oleh sebab itu, saya:
+Project mata kuliah **Data Raya dan Pemrograman** memberikan penugasan untuk menampilkan dataset. Teruntuk dataset saya, yakni [data penyebab kematian di Indonesia yang dilaporkan (2000–2022)], data tersebut sudah dibersihkan dan dianalisis ke dalam dashboard interaktif menggunakan Streamlit. Oleh sebab itu, saya:
 
 **Nama:** Krishna Aryal  
 **NIM:** 1305625016  
