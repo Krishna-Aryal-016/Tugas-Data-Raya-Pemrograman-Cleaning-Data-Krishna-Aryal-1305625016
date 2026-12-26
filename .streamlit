@@ -1,0 +1,17 @@
+# ==========================================================
+# KONFIGURASI STREAMLIT
+# simpan sebagai: .streamlit/config.toml (di dalam folder project)
+# ==========================================================
+
+# ---------- 1. TEMA TAMPILAN ----------
+[theme]
+base = "light"
+primaryColor = "#2E6FD8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F2F5FA"
+textColor = "#1F2933"
+font = "sans serif"
+
+# ---------- 2. PENGGUNAAN DATA ----------
+[browser]
+gatherUsageStats = false
